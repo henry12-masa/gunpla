@@ -53583,6 +53583,147 @@
 						"x"
 					]
 				}
+			},
+			{
+				"id": "kit-hg-ashtaron",
+				"slug": "hg-ashtaron",
+				"status": "published",
+				"data": {
+					"title": "HG 1/144 ガンダムアシュタロン",
+					"model_number": "NRX-0015",
+					"release_year": 2026,
+					"released": "2026-11",
+					"scale": "1/144",
+					"tier": "recommended",
+					"summary": "オルバ・フロストのガンダムを、今のHGで。",
+					"curator_note": "背中のアトミックシザースが、差し替えなしで開いて動く新しいHG。",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b0",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2bk",
+									"text": "どんなキット",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b1",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2bl",
+									"text": "『機動新世紀ガンダムX』で、フロスト兄弟の弟オルバ・フロストが乗るガンダムアシュタロン。2026年11月28日に、今のHGの作りで発売されたキットだ。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b2",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2bm",
+									"text": "組みどころ",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b3",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2bn",
+									"text": "背中の大きなはさみ、アトミックシザースは、差し替えなしで展開・収納でき、動かすこともできる。一部のパーツを差し替えると、MA形態への変形も再現できる。ビームスピアはクロスボウの形にもでき、ビームサーベルとサーベル用のエフェクトパーツも付く。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b4",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2bo",
+									"text": "ガンプラ史の中で",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b5",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2bp",
+									"text": "アシュタロンの1/144キットは、放送当時の1996年にも発売されていた。2026年10月に兄の機体ヴァサーゴが今のHGで出ており、それに続く弟の機体になる。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b6",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2bq",
+									"text": "こんな人におすすめ",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "hg-ashtaron-b7",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "hg-ashtaron-s2br",
+									"text": "ガンダムXのファン、ヴァサーゴと並べてフロスト兄弟の機体をそろえたい人に。",
+									"marks": []
+								}
+							]
+						}
+					],
+					"amazon_query": ""
+				},
+				"taxonomies": {
+					"era": [
+						"now"
+					],
+					"grade": [
+						"hg"
+					],
+					"series": [
+						"x"
+					]
+				}
 			}
 		],
 		"posts": [
