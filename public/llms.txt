@@ -1,0 +1,27 @@
+# 組み継ぐ
+
+> 1980年の1/144ガンダムから最新のHG・EGまで、いま作る価値のあるガンプラをグレード・作品・年代で横断するキュレーションサイト。
+
+- 公開URL: https://gunpla.napoblog.com/
+- 運営: [ナポブログ](https://napoblog.com/)
+
+## 主なページ
+
+- [トップ](https://gunpla.napoblog.com/)
+- [キット一覧(年代・グレード・作品・推し度で絞り込み)](https://gunpla.napoblog.com/kits)
+- [年表](https://gunpla.napoblog.com/timeline)
+- [グレードガイド](https://gunpla.napoblog.com/grades)
+- [全キット名簿(グレード別・年別)](https://gunpla.napoblog.com/catalog)
+- [特集](https://gunpla.napoblog.com/posts)
+- [検索](https://gunpla.napoblog.com/search)
+- [このサイトについて](https://gunpla.napoblog.com/pages/about)
+- [プライバシーポリシー](https://gunpla.napoblog.com/privacy)
+
+## 機械可読データ
+
+- [サイトマップ](https://gunpla.napoblog.com/sitemap.xml)
+- [RSSフィード](https://gunpla.napoblog.com/rss.xml)
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
